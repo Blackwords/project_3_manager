@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project 0: My Archive</title>
+    <style>
+        /* Базові стилі для краси */
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            background-color: #f4f7f6; 
+            display: flex; 
+            justify-content: center; 
+            padding-top: 50px;
+        }
+        .container { 
+            background: white; 
+            padding: 30px; 
+            border-radius: 15px; 
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1); 
+            width: 400px; 
+            text-align: center;
+        }
+        h1 { color: #333; margin-bottom: 20px; }
+        select, input { 
+            width: 100%; 
+            padding: 12px; 
+            margin: 8px 0; 
+            border: 1px solid #ddd; 
+            border-radius: 8px; 
+            box-sizing: border-box; /* Щоб падінги не роздували ширину */
+        }
+        button { 
+            width: 100%; 
+            padding: 12px; 
+            margin: 5px 0; 
+            border: none; 
+            border-radius: 8px; 
+            cursor: pointer; 
+            font-weight: bold; 
+            transition: 0.3s;
+        }
+        #add-btn { background-color: #007bff; color: white; }
+        #add-btn:hover { background-color: #0056b3; }
+        
+        #remove-btn { background-color: #dc3545; color: white; }
+        #remove-btn:hover { background-color: #a71d2a; }
+        
+        #random-btn { background-color: #28a745; color: white; }
+        #random-btn:hover { background-color: #1e7e34; }
+
+        .display-area { 
+            text-align: left; 
+            margin-top: 25px; 
+            padding-top: 15px; 
+            border-top: 1px solid #eee; 
+        }
+        p { margin: 10px 0; font-size: 0.95em; color: #444; line-height: 1.4; }
+        b { color: #000; }
+        
+        #task-status { 
+            margin-top: 20px; 
+            padding: 10px; 
+            background: #e9ecef; 
+            border-radius: 8px; 
+            min-height: 20px;
+            color: #0056b3;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Project 0</h1>
+        
+        <select id="category-select">
+            <option value="games">🎮 Гра</option>
+            <option value="books">📚 Книга</option>
+            <option value="movies">🎬 Фільм</option>
+        </select>
+
+        <input type="text" id="task-input" placeholder="Введіть назву тут...">
+        
+        <button id="add-btn">Додати до списку</button>
+        <button id="remove-btn">Видалити останнє (в категорії)</button>
+        <button id="random-btn">🎲 Рандомний вибір</button>
+
+        <div class="display-area">
+            <p id="games-list"><b>🎮 Ігри:</b> завантаження...</p>
+            <p id="books-list"><b>📚 Книги:</b> завантаження...</p>
+            <p id="movies-list"><b>🎬 Фільми:</b> завантаження...</p>
+        </div>
+        
+        <div id="task-status">Обери категорію і додай щось!</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
